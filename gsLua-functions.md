@@ -1,6 +1,7 @@
 Functions that are already made for you.
 ## Console
-### client.log(...)
+**client.log(...)**
+
 Outputs ... to the console
 
 Example:
@@ -9,7 +10,8 @@ Example:
 Output: 
 [gamesense] Hello!
 
-### client.exec(...)
+**client.exec(...)**
+
 Execute console command(s)
 
 Example:
@@ -18,7 +20,8 @@ Example:
 Output: 
 avaster: Hello!
 
-### client.cvar_get(cvar)
+**client.cvar_get(cvar)**
+
 Returns the value of cvar
 
 Example:
@@ -31,16 +34,21 @@ Output:
 ***
 
 
-### client.is_enemy(userid)
+## Other
+**client.is_enemy(userid)**
+
 Returns true if the userid is on the enemy team
 
-### client.is_local_player(userid)
+**client.is_local_player(userid)**
+
 Returns true if the userid is your userid
 
-### client.get_player_name(userid)
+**client.get_player_name(userid)**
+
 Returns the players name from userid or nil on failure
 
-### client.read_entity_prop(entindex, netvar)
+**client.read_entity_prop(entindex, netvar)**
+
 Returns value of the netvar on the entity
 
 Example:
@@ -49,5 +57,6 @@ Example:
 Output: 
 [gamesense] Health: 100 
 
-### client.userid_to_entindex(userid)
+**client.userid_to_entindex(userid)**
+
 Returns an entindex from userid
