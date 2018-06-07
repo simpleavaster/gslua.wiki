@@ -2,11 +2,12 @@
 
 ### Console
 
-1. **`log(str)`**
+1. **`log(str, ...)`**
 
     Output text to the console.
 
     `str` - The text you want to output.
+    `...` - Optional arguments separated by commas.
 
     * **Example:**
     
@@ -16,11 +17,12 @@
 
 
 
-2. **`exec(cmds)`**
+2. **`exec(cmds, ...)`**
 
     Execute console command(s).
 
     `cmds` - String of the commands you want to execute, separated by a `;`.
+    `...` - Optional arguments separated by commas.
 
     * **Example:**
 
