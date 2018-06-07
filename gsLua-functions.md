@@ -21,6 +21,10 @@ avaster: Hello!
 ### client.cvar_get(cvar)
 Returns the value of cvar
 
+
+***
+
+
 Example:
 `client.log('My name: ', client.cvar_get('name'))`
 
