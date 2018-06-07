@@ -21,15 +21,15 @@ avaster: Hello!
 ### client.cvar_get(cvar)
 Returns the value of cvar
 
-
-***
-
-
 Example:
 `client.log('My name: ', client.cvar_get('name'))`
 
 Output: 
 [gamesense] My name: avaster
+
+
+***
+
 
 ### client.is_enemy(userid)
 Returns true if the userid is on the enemy team
