@@ -1,62 +1,82 @@
-These are functions that are already made for you.
-## Console
-**client.log(...)**
+## client
 
->Outputs ... to the console
+### Console
 
->Example:
->`client.log("Hello!")`
+1. **`log(str)`**
 
->Output: 
->[gamesense] Hello!
+    Output text to the console.
 
-**client.exec(...)**
+    `str` - The text you want to output.
 
->Execute console command(s)
-
->Example:
->`client.exec("say Hello!")`
-
->Output: 
->avaster: Hello!
-
-**client.cvar_get(cvar)**
-
->Returns the value of cvar
-
->Example:
->`client.log('My name: ', client.cvar_get('name'))`
-
->Output: 
->[gamesense] My name: avaster
+    * **Example:**
+    
+        `client.log("Hello!")`
+        
+        >[gamesense] Hello!
 
 
-***
+
+2. **`exec(cmds)`**
+
+    Execute console command(s).
+
+    `cmds` - String of the commands you want to execute, separated by a `;`.
+
+    * **Example:**
+
+        `client.exec("say Hello!")`
+
+        >avaster: Hello!
+
+3. **`cvar_get(cvar)`**
+
+    Returns the value of a cvar.
+
+    `cvar` - The name of the cvar you want to get the value of.
+
+    * **Example:**
+
+        `client.log('My name: ', client.cvar_get('name'))`
+
+        >[gamesense] My name: avaster
 
 
-## Other
-**client.is_enemy(userid)**
+### Other
 
->Returns true if the userid is on the enemy team
+1. **`is_enemy(userid)`**
 
-**client.is_local_player(userid)**
+    Returns true if the specified `userid` is on the enemy team.
 
->Returns true if the userid is your userid
+    `userid` - The `userid` of the player.
 
-**client.get_player_name(userid)**
+2. **`is_local_player(userid)`**
 
->Returns the players name from userid or nil on failure
+    Returns true if the specified `userid` is you.
 
-**client.read_entity_prop(entindex, netvar)**
+    `userid` - The `userid` of the player.
 
->Returns value of the netvar on the entity
+3. **`get_player_name(userid)`**
 
->Example:
->`client.log('Health: ', read_entity_prop(myentindex, "m_iHealth"))`
+    Returns the players name from `userid`, or nil if the user does not exist.
 
->Output: 
->[gamesense] Health: 100 
+    `userid` - The `userid` of the player.
 
-**client.userid_to_entindex(userid)**
+4. **`read_entity_prop(entindex, netvar)`**
 
->Returns an entindex from userid
+    Returns value of the netvar on the entity
+
+    `entindex` - The entity index you want to access.
+
+    `netvar` - The name of the property you want to know the value of.
+
+    * **Example:**
+
+        `client.log('Health: ', read_entity_prop(myentindex, "m_iHealth"))`
+
+        >[gamesense] Health: 100 
+
+5. **`userid_to_entindex(userid)`**
+
+    Returns an `entindex` from a `userid`.
+
+    `userid` - The `userid` of the player.
