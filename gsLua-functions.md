@@ -1,4 +1,4 @@
-Functions that are already made for you.
+These are functions that are already made for you.
 ## Console
 **client.log(...)**
 
