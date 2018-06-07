@@ -1,5 +1,5 @@
 Functions that are already made for you.
-
+## Console
 ### client.log(...)
 Outputs ... to the console
 
@@ -17,6 +17,15 @@ Example:
 
 Output: 
 avaster: Hello!
+
+### client.cvar_get(cvar)
+Returns the value of cvar
+
+Example:
+`client.log('My name: ', client.cvar_get('name'))`
+
+Output: 
+[gamesense] My name: avaster
 
 ### client.is_enemy(userid)
 Returns true if the userid is on the enemy team
@@ -38,12 +47,3 @@ Output:
 
 ### client.userid_to_entindex(userid)
 Returns an entindex from userid
-
-### client.cvar_get(cvar)
-Returns the value of cvar
-
-Example:
-`client.log('My name: ', client.cvar_get('name'))`
-
-Output: 
-[gamesense] My name: avaster
