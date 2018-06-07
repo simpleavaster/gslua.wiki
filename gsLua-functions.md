@@ -7,6 +7,7 @@
     Output text to the console.
 
     `str` - The text you want to output.
+
     `...` - Optional arguments separated by commas.
 
     * **Example:**
@@ -22,6 +23,7 @@
     Execute console command(s).
 
     `cmds` - String of the commands you want to execute, separated by a `;`.
+
     `...` - Optional arguments separated by commas.
 
     * **Example:**
